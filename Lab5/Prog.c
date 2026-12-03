@@ -45,19 +45,19 @@ int main() {
     };
 
     int matrix1[3][3] = {
-        {},
-        {},
-        {}
-    }
+        {5, 2, 3},
+        {1, 9, 6},
+        {4, 7, 8}
+    };
 
     for (int i = 0; i < M; i++) {
-        hoar(matrix[i], 0, N - 1);
+        hoar(matrix1[i], 0, N - 1);
     }
 
     printf("Sorted matrix:\n");
     for (int i = 0; i < M; i++){
         for (int j = 0; j < N; j++){
-            printf("%d ", matrix[i][j]);
+            printf("%d ", matrix1[i][j]);
         }
         printf("\n");
     }

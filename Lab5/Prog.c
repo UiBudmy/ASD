@@ -64,6 +64,9 @@ int main() {
         printf("\n");
     }
 
+    for (int i = 0; i < K; i++) {
+        hoar(matrix1[i], 0, P - 1);
+    }
     printf("Sorted second matrix:\n");
     for (int i = 0; i < K; i++){
         for (int j = 0; j < P; j++){

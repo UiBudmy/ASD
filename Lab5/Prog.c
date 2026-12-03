@@ -52,11 +52,22 @@ int main() {
         {9, 7, 8}
     };
 
+    for (int i = 0; i < K; i++) {
+        hoar(matrix1[i], 0, P - 1);
+    }
+    printf("Sorted first matrix:\n");
+    for (int i = 0; i < K; i++){
+        for (int j = 0; j < P; j++){
+            printf("%d ", matrix1[i][j]);
+        }
+        printf("\n");
+    }
+
     for (int i = 0; i < M; i++) {
         hoar(matrix[i], 0, N - 1);
     }
 
-    printf("Sorted first matrix:\n");
+    printf("Sorted second matrix:\n");
     for (int i = 0; i < M; i++){
         for (int j = 0; j < N; j++){
             printf("%d ", matrix[i][j]);
@@ -64,16 +75,7 @@ int main() {
         printf("\n");
     }
 
-    for (int i = 0; i < K; i++) {
-        hoar(matrix1[i], 0, P - 1);
-    }
-    printf("Sorted second matrix:\n");
-    for (int i = 0; i < K; i++){
-        for (int j = 0; j < P; j++){
-            printf("%d ", matrix1[i][j]);
-        }
-        printf("\n");
-    }
+    
 
     return 0;
 }

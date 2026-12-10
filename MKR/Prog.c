@@ -2,11 +2,10 @@
 
 double calculate(int n, double x) {
     double y = 0.0;
-    double curr = x;
+    double res = 0.0;
 
     for (int i = 1; i <= n; i++) {
-        y += curr;
-        curr = -curr * x * x / ((2 * i) * (2 * i + 1));
+        
     }
 
     return y;

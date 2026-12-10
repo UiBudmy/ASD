@@ -4,10 +4,8 @@
 double calculate(int n, double x) {
     double res = 0.0;
     double up_line = 0.0;
-    double und_line = 0.0;
+    double und_line = 1.0;
     for (int i = 1; i <= n; i++) {
-
-        double und_line = 1.0;
 
         for (int k = 1; k <= (2 * i - 1); k++) {
             und_line *= k;
@@ -31,7 +29,7 @@ int main() {
     printf("Enter x: ");
     scanf("%lf", &x);
 
-    double result = calculate(x, n);
+    double result = calculate(n, x);
     printf("Y = %.10lf\n", result);
 
     return 0;

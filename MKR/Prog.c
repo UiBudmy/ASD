@@ -11,8 +11,6 @@ double calculate(int n, double x) {
             und_line *= k;
         }
         up_line = pow(x, (2 * i - 1));
-        
-
         res += pow(-1.0, i - 1) * up_line / und_line;
     }
 
@@ -23,11 +21,11 @@ int main() {
     double x;
     int n;
 
-    printf("Enter n: ");
-    scanf("%d", &n);
-
     printf("Enter x: ");
     scanf("%lf", &x);
+
+    printf("Enter n: ");
+    scanf("%d", &n);
 
     double result = calculate(n, x);
     printf("Y = %.10lf\n", result);

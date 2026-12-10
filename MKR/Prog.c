@@ -7,7 +7,11 @@ double calculate(int n, double x) {
     double und_line = 0.0;
     for (int i = 1; i <= n; i++) {
 
-        und_line = (2 * i - 1);
+        double und_line = 1.0;
+
+        for (int k = 1; k <= (2 * i - 1); k++) {
+            und_line *= k;
+        }
         up_line = pow(x, (2 * i - 1));
         
 

@@ -11,7 +11,7 @@ double calculate(int n, double x) {
             und_line *= k;
         }
         up_line = pow(x, (2 * i - 1));
-        res += pow(-1.0, i - 1) * up_line / und_line;
+        res += pow(-1.0, i - 1) * (up_line / und_line);
     }
 
     return res;
